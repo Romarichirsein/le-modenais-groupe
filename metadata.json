@@ -1,0 +1,8 @@
+{
+  "name": "Le Modenais Groupe",
+  "description": "Portail d'excellence multisectoriel entre le Cameroun et l'Italie : Produits Italiens, Voyage, Immobilier, Automobile et Agriculture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

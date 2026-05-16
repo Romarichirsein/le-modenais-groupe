@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-brand-green: #008C45;
+  --color-brand-red: #CD212A;
+  --color-brand-white: #FAF9F6;
+  --color-brand-gold: #D4AF37;
+  --color-brand-black: #1A1A1A;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-white text-brand-black font-sans antialiased selection:bg-brand-red/20 selection:text-brand-red;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.bento-card {
+  @apply bg-white border border-neutral-200 shadow-xs p-8 flex flex-col justify-between overflow-hidden relative transition-all duration-300 hover:shadow-md;
+}
+
+.luxury-gradient-green {
+  background: linear-gradient(135deg, #064e3b 0%, #008C45 100%);
+}
+
+.luxury-gradient-red {
+  background: linear-gradient(135deg, #7f1d1d 0%, #CD212A 100%);
+}
+
+.glass-card {
+  @apply bg-white/10 backdrop-blur-md border border-white/20;
+}
+
+.text-reveal {
+  @apply overflow-hidden;
+}
+
+.text-reveal span {
+  @apply inline-block translate-y-full animate-[reveal_1s_cubic-bezier(0.77,0,0.175,1)_forwards];
+}
+
+@keyframes reveal {
+  0% { transform: translateY(100%); }
+  100% { transform: translateY(0); }
+}
